@@ -83,6 +83,13 @@ export const frontendProjects = [
     url: "https://movie-searching-app-8pwp.vercel.app/",
     stack: ["React", "API", "JavaScript"],
   },
+  {
+    name: "E-Commerce Project",
+    type: "wordpress",
+    desc: "Real-World Client Project ",
+    url: "https://towelsworld.in/",
+    stack: ["WordPress", "WooCommerce", "Elementor"],
+  },
 ];
 export const backendProjects = [
   {
